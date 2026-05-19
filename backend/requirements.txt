@@ -1,0 +1,43 @@
+# FastAPI & Server
+fastapi
+uvicorn[standard]
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+pydantic[email]
+pydantic-settings
+
+# Database
+sqlalchemy[asyncio]
+asyncpg
+alembic
+pgvector
+
+# Redis & Celery
+redis
+celery[redis]
+
+# File Processing
+pandas
+openpyxl
+xlrd
+python-magic-bin
+
+# AI & Embeddings
+openai
+langchain
+langgraph
+sentence-transformers
+numpy
+
+# Socket.IO
+python-socketio
+
+# Rate Limiting
+slowapi
+limits
+
+# Utilities
+python-dotenv
+httpx
+aiofiles

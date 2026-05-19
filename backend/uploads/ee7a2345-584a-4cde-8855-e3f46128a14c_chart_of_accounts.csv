@@ -1,0 +1,43 @@
+account_code,account_description,parent_account_code,account_type,sync_status
+1000,Cas,,BS,synced
+1100,Current Assets,1000,BS,synced
+1110,Cash and Cash Equivalents,1100,BS,synced
+1111,Petty Cash,1110,BS,stale
+1112,Bank - Operating Account,1110,BS,synced
+1113,Bank - Payroll Account,1110,BS,synced
+1120,Accounts Receivable,1100,BS,pending
+1121,Trade Receivables,1120,BS,pending
+1122,Allowance for Doubtful Accounts,1120,BS,synced
+1130,Inventory,1100,BS,synced
+1140,Prepaid Expenses,1100,BS,synced
+1200,Non-Current Assets,1000,BS,synced
+1210,"Property, Plant & Equipment",1200,BS,synced
+1220,Accumulated Depreciation,1200,BS,stale
+1230,Intangible Assets,1200,BS,synced
+2000,Liabilities,,BS,synced
+200001,something weird,2000,BS,synced
+2001,lol,200001,PL,synced
+2100,Current Liabilities,2000,BS,conflict
+2110,Accounts Payable,2100,BS,conflict
+2120,Accrued Expenses,2100,BS,synced
+2130,Short-Term Debt,2100,BS,synced
+2200,Non-Current Liabilities,2000,BS,synced
+2210,Long-Term Debt,2200,BS,synced
+2220,Deferred Tax Liabilities,2200,BS,synced
+3000,Equity,,BS,synced
+3100,Common Stock,3000,BS,synced
+3200,Retained Earnings,3000,BS,synced
+3300,Additional Paid-In Capital,3000,BS,synced
+4000,Revenue,,PL,synced
+4100,Product Revenue,4000,PL,synced
+4200,Service Revenue,4000,PL,stale
+4300,Other Income,4000,PL,synced
+5000,Cost of Goods Sold,,PL,synced
+5100,Direct Materials,5000,PL,synced
+5200,Direct Labor,5000,PL,synced
+6000,Operating Expenses,,PL,pending
+6100,Salaries & Wages,6000,PL,pending
+6200,Rent Expense,6000,PL,synced
+6300,Utilities,6000,PL,synced
+6400,Depreciation Expense,6000,PL,synced
+6500,Insurance,6000,PL,synced
